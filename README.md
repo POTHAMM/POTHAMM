@@ -45,13 +45,13 @@ My interests sit at the intersection of **security engineering, intelligent syst
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/POTHAMM/Linux-Privilege-Escalation-Scanner">Linux Privilege Escalation Scanner</a></h3>
-      <p>GUI-based local and remote Linux security auditing tool that checks for risky configurations, including SUID/SGID binaries, world-writable files, and cron misconfigurations.</p>
+      <p>Python/Tkinter toolkit for local host checks (including SUID/SGID paths and system context) and Nmap-based remote TCP service assessment. Findings are heuristic leads that require manual validation.</p>
       <p><sub>Python · Linux · Tkinter · Nmap</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/POTHAMM/News-Summarizer">NewsDigest</a></h3>
-      <p>AI-powered web application that summarizes news articles from supplied URLs and presents concise results that users can copy.</p>
-      <p><sub>Next.js · JavaScript · Google Gemini</sub></p>
+      <p>AI-assisted article summarizer that accepts a supplied URL and uses a server-side Genkit flow with Google Gemini to generate up to five key points. The current prototype uses basic response-text truncation and documents its URL-fetching security limitations.</p>
+      <p><sub>TypeScript · Next.js 15 · Genkit · Google Gemini 2.0 Flash</sub></p>
     </td>
   </tr>
 </table>
@@ -67,8 +67,11 @@ Exploring how graph-based behavioural analysis can help identify unusual delegat
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Genkit-4285F4?style=flat-square&logo=google&logoColor=white" alt="Genkit" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
