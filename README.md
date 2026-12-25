@@ -50,7 +50,7 @@ My interests sit at the intersection of **security engineering, intelligent syst
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/POTHAMM/News-Summarizer">NewsDigest</a></h3>
-      <p>AI-assisted article summarizer that accepts a supplied URL and uses a server-side Genkit flow with Google Gemini to generate up to five key points. The current prototype uses basic response-text truncation and documents its URL-fetching security limitations.</p>
+      <p>AI-assisted article summarizer built with Next.js, Genkit and Google Gemini. Uses SSRF-hardened URL retrieval, heuristic main-content extraction, publisher metadata and concise AI-generated key takeaways.</p>
       <p><sub>TypeScript · Next.js 15 · Genkit · Google Gemini 2.0 Flash</sub></p>
     </td>
   </tr>
