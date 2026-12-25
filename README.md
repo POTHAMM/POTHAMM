@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0B1220,100:123B5D&height=190&section=header&text=PRATHAM%20SOLANKI&fontSize=40&fontColor=E6EDF3&animation=fadeIn&fontAlignY=38&desc=CYBERSECURITY%20%7C%20AI%20SECURITY%20%7C%20DIGITAL%20FORENSICS%20%7C%20GRC&descAlignY=63&descSize=14" alt="Pratham Solanki profile banner" />
   <p>
     <strong>Computer Science & Engineering | Cybersecurity</strong><br />
